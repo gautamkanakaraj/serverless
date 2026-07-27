@@ -1,0 +1,30 @@
+.statusbar {
+  height: var(--statusbar-h);
+  background: var(--accent);
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  gap: 0;
+  flex-shrink: 0;
+  font-size: 11px;
+  color: rgba(255,255,255,0.9);
+}
+
+.statusbar-item {
+  padding: 0 8px;
+  white-space: nowrap;
+}
+.statusbar-item.brand { font-weight: 700; letter-spacing: 0.3px; }
+.statusbar-item.dim { color: rgba(255,255,255,0.65); }
+
+.statusbar-item.ws-live { color: #a7f3d0; }
+.statusbar-item.ws-connecting { color: #fde68a; }
+.statusbar-item.ws-error { color: #fca5a5; }
+
+.statusbar-sep {
+  width: 1px; height: 14px;
+  background: rgba(255,255,255,0.25);
+  flex-shrink: 0;
+}
+
+.statusbar-spacer { flex: 1; }

@@ -1,0 +1,31 @@
+.activity-bar {
+  width: var(--activity-w);
+  flex-shrink: 0;
+  background: var(--bg-activity);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 0;
+}
+.activity-top { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.activity-bottom { margin-top: auto; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.activity-sep { width: 28px; height: 1px; background: var(--border); margin: 6px 0; }
+
+.activity-btn {
+  position: relative;
+  width: 42px; height: 42px;
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--text-subtle);
+  transition: color 0.15s, background 0.15s;
+}
+.activity-btn:hover { color: var(--text-muted); background: var(--bg-hover); }
+.activity-btn.active { color: var(--accent-2); }
+.activity-btn.active::before {
+  content: '';
+  position: absolute; left: 0; top: 8px; bottom: 8px;
+  width: 2px;
+  background: var(--accent-2);
+  border-radius: 0 2px 2px 0;
+}
